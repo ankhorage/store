@@ -1,0 +1,9 @@
+graph LR
+  module_src_features_local_persistence_adapters_createIndexedDbStore_ts["src/features/local-persistence/adapters/createIndexedDbStore.ts"]
+  module_src_features_local_persistence_adapters_createMemoryStore_ts["src/features/local-persistence/adapters/createMemoryStore.ts"]
+  module_src_features_local_persistence_ports_localStore_ts["src/features/local-persistence/ports/localStore.ts"]
+  module_src_index_test_ts["src/index.test.ts"]
+  module_src_index_ts["src/index.ts"]
+  module_src_features_local_persistence_adapters_createIndexedDbStore_ts --> module_src_features_local_persistence_ports_localStore_ts
+  module_src_features_local_persistence_adapters_createMemoryStore_ts --> module_src_features_local_persistence_ports_localStore_ts
+  module_src_index_test_ts --> module_src_index_ts

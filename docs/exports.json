@@ -1,0 +1,353 @@
+[
+  {
+    "name": "createIndexedDbStore",
+    "title": null,
+    "description": "Create a browser IndexedDB adapter without reading browser globals during module evaluation.",
+    "isReadme": false,
+    "see": [],
+    "security": [],
+    "kind": "function",
+    "modulePath": "src/features/local-persistence/adapters/createIndexedDbStore.ts",
+    "sourceLocation": {
+      "filePath": "src/features/local-persistence/adapters/createIndexedDbStore.ts",
+      "line": 9,
+      "column": 1
+    },
+    "exportPaths": [
+      "src/index.ts"
+    ],
+    "relatedSymbols": [
+      "IndexedDbStoreOptions",
+      "LocalStorePort"
+    ],
+    "signatures": [
+      {
+        "label": "(options: IndexedDbStoreOptions) => LocalStorePort",
+        "parameters": [
+          {
+            "name": "options",
+            "type": "IndexedDbStoreOptions",
+            "required": true,
+            "description": null
+          }
+        ],
+        "returnType": "LocalStorePort",
+        "returnDescription": null
+      }
+    ],
+    "members": [],
+    "structuredRows": []
+  },
+  {
+    "name": "createMemoryStore",
+    "title": null,
+    "description": "Create an ordinary synchronous in-memory store for local composition and tests.",
+    "isReadme": false,
+    "see": [],
+    "security": [],
+    "kind": "function",
+    "modulePath": "src/features/local-persistence/adapters/createMemoryStore.ts",
+    "sourceLocation": {
+      "filePath": "src/features/local-persistence/adapters/createMemoryStore.ts",
+      "line": 4,
+      "column": 1
+    },
+    "exportPaths": [
+      "src/index.ts"
+    ],
+    "relatedSymbols": [
+      "LocalStorePort"
+    ],
+    "signatures": [
+      {
+        "label": "() => LocalStorePort",
+        "parameters": [],
+        "returnType": "LocalStorePort",
+        "returnDescription": null
+      }
+    ],
+    "members": [],
+    "structuredRows": []
+  },
+  {
+    "name": "IndexedDbStoreOptions",
+    "title": null,
+    "description": null,
+    "isReadme": false,
+    "see": [],
+    "security": [],
+    "kind": "type",
+    "modulePath": "src/features/local-persistence/ports/localStore.ts",
+    "sourceLocation": {
+      "filePath": "src/features/local-persistence/ports/localStore.ts",
+      "line": 49,
+      "column": 1
+    },
+    "exportPaths": [
+      "src/index.ts"
+    ],
+    "relatedSymbols": [],
+    "signatures": [],
+    "members": [
+      {
+        "name": "databaseName",
+        "kind": "property",
+        "type": "string",
+        "required": true,
+        "description": null
+      },
+      {
+        "name": "storeName",
+        "kind": "property",
+        "type": "string",
+        "required": true,
+        "description": null
+      }
+    ],
+    "structuredRows": []
+  },
+  {
+    "name": "LocalStoreError",
+    "title": null,
+    "description": null,
+    "isReadme": false,
+    "see": [],
+    "security": [],
+    "kind": "type",
+    "modulePath": "src/features/local-persistence/ports/localStore.ts",
+    "sourceLocation": {
+      "filePath": "src/features/local-persistence/ports/localStore.ts",
+      "line": 8,
+      "column": 1
+    },
+    "exportPaths": [
+      "src/index.ts"
+    ],
+    "relatedSymbols": [
+      "LocalStoreErrorCode"
+    ],
+    "signatures": [],
+    "members": [
+      {
+        "name": "code",
+        "kind": "property",
+        "type": "LocalStoreErrorCode",
+        "required": true,
+        "description": null
+      },
+      {
+        "name": "message",
+        "kind": "property",
+        "type": "string",
+        "required": true,
+        "description": null
+      }
+    ],
+    "structuredRows": []
+  },
+  {
+    "name": "LocalStoreErrorCode",
+    "title": null,
+    "description": null,
+    "isReadme": false,
+    "see": [],
+    "security": [],
+    "kind": "unknown",
+    "modulePath": "src/features/local-persistence/ports/localStore.ts",
+    "sourceLocation": {
+      "filePath": "src/features/local-persistence/ports/localStore.ts",
+      "line": 5,
+      "column": 1
+    },
+    "exportPaths": [
+      "src/index.ts"
+    ],
+    "relatedSymbols": [],
+    "signatures": [],
+    "members": [],
+    "structuredRows": []
+  },
+  {
+    "name": "LocalStorePort",
+    "title": null,
+    "description": null,
+    "isReadme": false,
+    "see": [],
+    "security": [],
+    "kind": "type",
+    "modulePath": "src/features/local-persistence/ports/localStore.ts",
+    "sourceLocation": {
+      "filePath": "src/features/local-persistence/ports/localStore.ts",
+      "line": 25,
+      "column": 1
+    },
+    "exportPaths": [
+      "src/index.ts"
+    ],
+    "relatedSymbols": [
+      "LocalStoreResult",
+      "StoreOperation"
+    ],
+    "signatures": [],
+    "members": [
+      {
+        "name": "read",
+        "kind": "method",
+        "type": "(key: string) => StoreOperation<LocalStoreResult<string | undefined>>",
+        "required": true,
+        "description": null
+      },
+      {
+        "name": "remove",
+        "kind": "method",
+        "type": "(key: string) => StoreOperation<LocalStoreResult>",
+        "required": true,
+        "description": null
+      },
+      {
+        "name": "write",
+        "kind": "method",
+        "type": "(key: string, value: string) => StoreOperation<LocalStoreResult>",
+        "required": true,
+        "description": null
+      }
+    ],
+    "structuredRows": []
+  },
+  {
+    "name": "LocalStoreResult",
+    "title": null,
+    "description": null,
+    "isReadme": false,
+    "see": [],
+    "security": [],
+    "kind": "unknown",
+    "modulePath": "src/features/local-persistence/ports/localStore.ts",
+    "sourceLocation": {
+      "filePath": "src/features/local-persistence/ports/localStore.ts",
+      "line": 14,
+      "column": 1
+    },
+    "exportPaths": [
+      "src/index.ts"
+    ],
+    "relatedSymbols": [],
+    "signatures": [],
+    "members": [],
+    "structuredRows": []
+  },
+  {
+    "name": "ProtectedStorageProtection",
+    "title": null,
+    "description": null,
+    "isReadme": false,
+    "see": [],
+    "security": [],
+    "kind": "type",
+    "modulePath": "src/features/local-persistence/ports/localStore.ts",
+    "sourceLocation": {
+      "filePath": "src/features/local-persistence/ports/localStore.ts",
+      "line": 32,
+      "column": 1
+    },
+    "exportPaths": [
+      "src/index.ts"
+    ],
+    "relatedSymbols": [],
+    "signatures": [],
+    "members": [
+      {
+        "name": "atRest",
+        "kind": "property",
+        "type": "\"platform-protected\"",
+        "required": true,
+        "description": null
+      },
+      {
+        "name": "authentication",
+        "kind": "property",
+        "type": "\"not-required\" | \"required\" | \"unsupported\"",
+        "required": true,
+        "description": null
+      }
+    ],
+    "structuredRows": []
+  },
+  {
+    "name": "ProtectedStorePort",
+    "title": null,
+    "description": null,
+    "isReadme": false,
+    "see": [],
+    "security": [],
+    "kind": "type",
+    "modulePath": "src/features/local-persistence/ports/localStore.ts",
+    "sourceLocation": {
+      "filePath": "src/features/local-persistence/ports/localStore.ts",
+      "line": 44,
+      "column": 1
+    },
+    "exportPaths": [
+      "src/index.ts"
+    ],
+    "relatedSymbols": [
+      "LocalStoreResult",
+      "ProtectedStorageProtection",
+      "StoreOperation"
+    ],
+    "signatures": [],
+    "members": [
+      {
+        "name": "protection",
+        "kind": "property",
+        "type": "ProtectedStorageProtection",
+        "required": true,
+        "description": null
+      },
+      {
+        "name": "read",
+        "kind": "method",
+        "type": "(key: string) => StoreOperation<LocalStoreResult<string | undefined>>",
+        "required": true,
+        "description": null
+      },
+      {
+        "name": "remove",
+        "kind": "method",
+        "type": "(key: string) => StoreOperation<LocalStoreResult>",
+        "required": true,
+        "description": null
+      },
+      {
+        "name": "write",
+        "kind": "method",
+        "type": "(key: string, value: string) => StoreOperation<LocalStoreResult>",
+        "required": true,
+        "description": null
+      }
+    ],
+    "structuredRows": []
+  },
+  {
+    "name": "StoreOperation",
+    "title": null,
+    "description": null,
+    "isReadme": false,
+    "see": [],
+    "security": [],
+    "kind": "unknown",
+    "modulePath": "src/features/local-persistence/ports/localStore.ts",
+    "sourceLocation": {
+      "filePath": "src/features/local-persistence/ports/localStore.ts",
+      "line": 2,
+      "column": 1
+    },
+    "exportPaths": [
+      "src/index.ts"
+    ],
+    "relatedSymbols": [],
+    "signatures": [],
+    "members": [],
+    "structuredRows": []
+  }
+]

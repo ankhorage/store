@@ -1,0 +1,35 @@
+graph LR
+  module_src_features_local_persistence_adapters_createIndexedDbStore_ts["src/features/local-persistence/adapters/createIndexedDbStore.ts"]
+  module_src_features_local_persistence_adapters_createMemoryStore_ts["src/features/local-persistence/adapters/createMemoryStore.ts"]
+  module_src_features_local_persistence_ports_localStore_ts["src/features/local-persistence/ports/localStore.ts"]
+  module_src_index_test_ts["src/index.test.ts"]
+  module_src_index_ts["src/index.ts"]
+  export_createIndexedDbStore["createIndexedDbStore"]
+  module_src_features_local_persistence_adapters_createIndexedDbStore_ts --> export_createIndexedDbStore
+  export_createIndexedDbStore -.-> export_IndexedDbStoreOptions
+  export_createIndexedDbStore -.-> export_LocalStorePort
+  export_createMemoryStore["createMemoryStore"]
+  module_src_features_local_persistence_adapters_createMemoryStore_ts --> export_createMemoryStore
+  export_createMemoryStore -.-> export_LocalStorePort
+  export_IndexedDbStoreOptions["IndexedDbStoreOptions"]
+  module_src_features_local_persistence_ports_localStore_ts --> export_IndexedDbStoreOptions
+  export_LocalStoreError["LocalStoreError"]
+  module_src_features_local_persistence_ports_localStore_ts --> export_LocalStoreError
+  export_LocalStoreError -.-> export_LocalStoreErrorCode
+  export_LocalStoreErrorCode["LocalStoreErrorCode"]
+  module_src_features_local_persistence_ports_localStore_ts --> export_LocalStoreErrorCode
+  export_LocalStorePort["LocalStorePort"]
+  module_src_features_local_persistence_ports_localStore_ts --> export_LocalStorePort
+  export_LocalStorePort -.-> export_LocalStoreResult
+  export_LocalStorePort -.-> export_StoreOperation
+  export_LocalStoreResult["LocalStoreResult"]
+  module_src_features_local_persistence_ports_localStore_ts --> export_LocalStoreResult
+  export_ProtectedStorageProtection["ProtectedStorageProtection"]
+  module_src_features_local_persistence_ports_localStore_ts --> export_ProtectedStorageProtection
+  export_ProtectedStorePort["ProtectedStorePort"]
+  module_src_features_local_persistence_ports_localStore_ts --> export_ProtectedStorePort
+  export_ProtectedStorePort -.-> export_LocalStoreResult
+  export_ProtectedStorePort -.-> export_ProtectedStorageProtection
+  export_ProtectedStorePort -.-> export_StoreOperation
+  export_StoreOperation["StoreOperation"]
+  module_src_features_local_persistence_ports_localStore_ts --> export_StoreOperation
