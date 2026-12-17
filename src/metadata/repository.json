@@ -1,0 +1,7 @@
+{
+  "kind": "library",
+  "purpose": "Provide provider-neutral local key-value persistence ports while keeping ordinary and protected storage guarantees separate.",
+  "schemaVersion": 1,
+  "summary": "Provider-neutral local key-value persistence ports for ordinary and protected application data.",
+  "title": "@ankhorage/store"
+}
